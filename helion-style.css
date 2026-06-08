@@ -7,7 +7,7 @@
 header {
     height: 700px;
     width: 100%;
-    border: 5px solid yellow;
+    /* border: 5px solid yellow; */
     background-color: black;
     position: relative;
     overflow: hidden;
